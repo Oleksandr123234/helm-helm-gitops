@@ -5,7 +5,7 @@ This repository contains the GitOps configuration for the `Applications` that ar
 Structure of the repository is as follows:
 
 ```bash
-<pipeline-name>/<stage-name>/<application-name>-values.yaml
+<deployment-flow-name>/<environment-name>/<application-name>-values.yaml
 ```
 
 For example:
